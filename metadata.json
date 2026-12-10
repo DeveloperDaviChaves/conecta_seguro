@@ -1,0 +1,6 @@
+{
+  "name": "Conecta Seguro",
+  "description": "Aplicativo educativo e acessível de segurança digital para pessoas idosas (60+): aprender, reconhecer golpes e se proteger offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
