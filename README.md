@@ -8,3 +8,4 @@ App de segurança digital [descreva em uma frase].
 4. Abra o app
 
 Requer Android 7.0 ou superior.
+È nescessário selecionar "Instalar de fontes desconhecidas" na hora da istalação
